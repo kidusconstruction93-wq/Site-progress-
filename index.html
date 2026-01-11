@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Site Progress Control</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Construction Site Daily Progress</h2>
+
+<div class="card">
+    <input id="siteName" placeholder="Site Name">
+    <input id="reportDate" type="date">
+</div>
+
+<div class="card">
+    <h3>Daily Work Entry</h3>
+
+    <input id="worker" placeholder="Worker Name">
+    <input id="workItem" placeholder="Work Item (e.g. Slab Casting)">
+    <input id="quantity" type="number" placeholder="Quantity">
+    <input id="unit" placeholder="Unit (m³, m², No.)">
+
+    <button onclick="addEntry()">Add Entry</button>
+</div>
+
+<div class="card">
+    <h3>Daily Records</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Worker</th>
+                <th>Work</th>
+                <th>Qty</th>
+                <th>Unit</th>
+            </tr>
+        </thead>
+        <tbody id="records"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
